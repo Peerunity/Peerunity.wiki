@@ -77,6 +77,7 @@ Digital Services
 
 * [CrownCloud](http://crowncloud.net/) - Virtual Private Server and online Hosting
 * [CINIPAC](http://www.cinipac.com/) - Offshore Anonymous German website provides Virtual Private Networks, Virtual Private Servers, Domains, Online Hosting, and Dedicated servers
+* [CoinForWeb](http://www.coinforweb.com/) - Create your website in minutes. Drag and Drop website builder. Hosting included. Awesome templates.
 
 Other Services
 
