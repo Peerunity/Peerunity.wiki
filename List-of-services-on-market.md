@@ -72,6 +72,7 @@ Physical Goods and Games(including steam codes)
 * [All Things Luxury](http://www.allthingsluxury.biz/Pay-With-AltCoins.html) - British Columbia based discount fashion jewelry and luxury goods business
 * [Distinguished Imports](https://distinguishedimports.com/shop/) - Online home goods retailer focused on old-world quality and craftsmanship
 * [BitElectronics](http://bitelectronics.net/) - Consumer electronics & PC part shop. Worldwide shipping
+* [Lucid Posters & Prints](http://LucidPosters.com/) - Custom prints on a variety of media in a huge range of sizes from small to giant. Choose or print your own.
 
 Digital Services
 
