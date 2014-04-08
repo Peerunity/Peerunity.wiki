@@ -1,6 +1,7 @@
 ### Release Notes and Discussions
 
-* [Main Discussion](https://bitcointalk.org/index.php?topic=101820.0)
+* [Official Forum at Peercointalk](http://www.peercointalk.org/)
+* [Main Discussion Thread at Bitcointalk](https://bitcointalk.org/index.php?topic=101820.0)
 * [0.4.0](http://www.peercointalk.org/index.php?topic=2473.0)
 * [0.3.0](https://bitcointalk.org/index.php?topic=144964.0;all)
 * [0.2.2](https://bitcointalk.org/index.php?topic=124083.0;all)
