@@ -1,6 +1,6 @@
 Welcome to PPCoin wiki!
 
-**Important Notice: Upgrade to v0.3.0 is required before March 20, 2013. See https://bitcointalk.org/index.php?topic=144964.0 for detailed instructions.**
+**Important Notice: Upgrade to v0.4.0 is required before May 4th, 2014. See http://www.peercointalk.org/index.php?topic=2473.0 for detailed instructions.**
 
 ### [[Installation]]
 
