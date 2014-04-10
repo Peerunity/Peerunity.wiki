@@ -20,6 +20,7 @@
 * [Crypto Street Exchange (USD/EUR/CAD/JPY/GBP)](https://www.crypto.st/) (Private beta)
 * [Coin Market (USD)](http://coinmkt.com/) (Beta testing)
 * [Cryptocurrency Trading Path Finder](http://ctpathfinder.com/) by Cetoc
+* [eCUREX GmbH](https://www.ecurex.com) The first legally operating crypto-currency exchange in Switzerland
 
 ### Other Wallet and Financial Services
 
