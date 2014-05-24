@@ -1,7 +1,5 @@
 Welcome to Peerunity wiki!
 
-**Important Notice: Upgrade to v0.4.0 is required before May 4th, 2014. See http://www.peercointalk.org/index.php?topic=2473.0 for detailed instructions.**
-
 ### [[Installation]]
 
 ### [[FAQ]]
