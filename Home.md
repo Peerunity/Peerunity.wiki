@@ -1,17 +1,17 @@
-Welcome to Peerunity wiki!
+## Getting Started With Peerunity
 
-### [[Installation]]
+#### Peerunity Binaries (Pre-compiled)
+Visit the [release page] (https://github.com/Peerunity/Peerunity/releases) for the lastest OS X/Linux/Windows builds.
 
-### [[FAQ]]
+#### Compiling Peerunity from Source
+1. [[Compile-Linux]]
+1. [[Compile-OS X]]
+1. [[Compile-Windows]]
 
-### [[Versions and Alerts]]
+### Services
+1. [[API Calls List]]
 
-### [Weekly Updates](https://bitcointalk.org/index.php?topic=114994.0;all)
-
-### [[List of Services on Market]]
-
-### [[History of Cryptocurrency]]
-
-### [[Press and Public Statements]]
-
-### [Bounty Projects](https://bitcointalk.org/index.php?topic=142295.0;all)
+### Peerunity Resources
+1. [Peerunity Forum](http://www.peercointalk.org/index.php?board=64.0) on PeercoinTalk.org
+1. [Open Issues / Submit a New Issue, Enhancement Request, or Question](https://github.com/peerunity/Peerunity/issues?page=1&state=open)
+1. [Pulse](https://github.com/peerunity/Peerunity/pulse)
