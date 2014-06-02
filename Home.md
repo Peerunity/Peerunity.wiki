@@ -4,9 +4,9 @@
 Visit the [release page] (https://github.com/Peerunity/Peerunity/releases) for the lastest OS X/Linux/Windows builds.
 
 #### Compiling Peerunity from Source
-1. [[Compile-Linux]]
-1. [[Compile-OS X]]
-1. [[Compile-Windows]]
+1. [[Compile Linux]]
+1. [[Compile OS X]]
+1. [[Compile Windows]]
 
 ### Services
 1. [[API Calls List]]
