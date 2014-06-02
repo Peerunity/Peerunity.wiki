@@ -1,6 +1,6 @@
 ## Getting Started With Peerunity
 
-#### Peerunity Binaries (Pre-compiled)
+#### Peerunity Releases (Pre-compiled)
 Visit the [release page] (https://github.com/Peerunity/Peerunity/releases) for the lastest OS X, Linux, and Windows builds.
 
 #### Compiling Peerunity from Source
