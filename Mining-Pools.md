@@ -1,1 +1,0 @@
-See [https://github.com/ppcoin/ppcoin/wiki/List-of-services-on-market](https://github.com/ppcoin/ppcoin/wiki/List-of-services-on-market) for an updated list of services.
