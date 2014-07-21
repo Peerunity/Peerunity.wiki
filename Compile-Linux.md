@@ -1,26 +1,17 @@
 ## Peerunity Daemon and QT Client
 
 ### Retrieve Dependency Packages
+On recent Ubuntu releases, the libdb4.8++-dev package is not in the default repositories. However it's in the bitcoin repository, which we can add with:
+
+```
+sudo apt-add-repository ppa:bitcoin/bitcoin
+```
+
+Then we need to make sure our build environment is up to date. For Debian and Ubuntu:
 
 ```
 $ sudo apt-get update
-$ sudo apt-get install git build-essential g++ libssl-dev libboost-all-dev libqrencode-dev qt4-qmake libqt4-dev
-```
-
-### Installing Berkeley Database
-
-```
-$ cd ~
-$ mkdir db-4.8.30.nc
-$ cd db-4.8.30.nc
-$ wget http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz
-$ tar -xzvf db-4.8.30.NC.tar.gz
-$ cd db-4.8.30.NC/build_unix
-$ ../dist/configure --enable-cxx
-$ make
-$ sudo make install
-$ sudo ln -s /usr/local/BerkeleyDB.4.8/lib/libdb-4.8.so /usr/lib/libdb-4.8.so
-$ sudo ln -s /usr/local/BerkeleyDB.4.8/lib/libdb_cxx-4.8.so /usr/lib/libdb_cxx-4.8.so
+$ sudo apt-get install git build-essential g++ libssl-dev libboost-all-dev libdb4.8++-dev libqrencode-dev qt4-qmake libqt4-dev
 ```
 
 ### Download and Install Mini-UPnPC
