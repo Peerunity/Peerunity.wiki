@@ -39,7 +39,7 @@ $ git clone https://github.com/Peerunity/Peerunity.git
 
 ```
 $ cd ~/Peerunity/src
-$ make -f makefile.unix BDB_INCLUDE_PATH="/usr/local/BerkeleyDB.4.8/include" BDB_LIB_PATH="/usr/local/BerkeleyDB.4.8/lib"
+$ make -f makefile.unix
 
 # daemon will be compiled, and can be started from the command line
 ```
@@ -50,7 +50,7 @@ $ make -f makefile.unix BDB_INCLUDE_PATH="/usr/local/BerkeleyDB.4.8/include" BDB
 
 ```
 $ cd ~/Peerunity
-$ qmake BDB_INCLUDE_PATH="/usr/local/BerkeleyDB.4.8/include" BDB_LIB_PATH="/usr/local/BerkeleyDB.4.8/lib"
+$ qmake
 $ make 
 
 #qt wallet will be compiled, and can be run by double clicking peerunity executable
