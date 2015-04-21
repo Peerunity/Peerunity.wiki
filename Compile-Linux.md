@@ -1,5 +1,7 @@
 ## Peerunity Daemon and QT Client
 
+This tutorial is based on Debian based Linux distributions like Ubuntu.
+
 ### Retrieve Dependency Packages
 On recent Ubuntu releases, the libdb4.8++-dev package is not in the default repositories. However it's in the bitcoin repository, which we can add with:
 
@@ -13,6 +15,16 @@ Then we need to make sure our build environment is up to date. For Debian and Ub
 $ sudo apt-get update
 $ sudo apt-get install git build-essential g++ libssl-dev libboost-all-dev libdb4.8++-dev libqrencode-dev qt4-qmake libqt4-dev
 ```
+
+### Install miniupnpc
+
+On recent Ubuntu releases you can find miniupnpc development libraries in the official repository.
+
+```
+sudo apt-get install libminiupnpc-dev libminiupnpc8
+```
+
+If you use older release, do it manually:
 
 ### Download and Install Mini-UPnPC
 
