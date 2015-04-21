@@ -3,15 +3,7 @@
 This tutorial is based on Debian based Linux distributions like Ubuntu.
 
 ### Retrieve Dependency Packages
-On recent Ubuntu releases, the libdb4.8++-dev package is not in the default repositories. However it's in the bitcoin repository, which we can add with:
 
-```
-sudo apt-add-repository ppa:bitcoin/bitcoin
-```
-
-Then we need to make sure our build environment is up to date. For Debian and Ubuntu:
-
-```
 $ sudo apt-get update
 $ sudo apt-get install git build-essential libssl-dev libboost-thread-dev libboost-filesystem-dev libboost-program-options-dev libdb++-dev libminiupnpc-dev libqrencode-dev qt4-qmake libqt4-dev
 ```
