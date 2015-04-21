@@ -13,29 +13,7 @@ Then we need to make sure our build environment is up to date. For Debian and Ub
 
 ```
 $ sudo apt-get update
-$ sudo apt-get install git build-essential g++ libssl-dev libboost-all-dev libdb4.8++-dev libqrencode-dev qt4-qmake libqt4-dev
-```
-
-### Install miniupnpc
-
-On recent Ubuntu releases you can find miniupnpc development libraries in the official repository.
-
-```
-sudo apt-get install libminiupnpc-dev libminiupnpc8
-```
-
-If you use older release, do it manually:
-
-### Download and Install Mini-UPnPC
-
-```
-$ mkdir miniupnpc
-$ cd miniupnpc
-$ wget "http://miniupnp.tuxfamily.org/files/download.php?file=miniupnpc-1.9.tar.gz"
-$ tar -zxvf download.php?file=miniupnpc-1.9.tar.gz
-$ cd miniupnpc-1.9/
-$ sudo make install
-$ cd ~/
+$ sudo apt-get install git build-essential libssl-dev libboost-thread-dev libboost-filesystem-dev libboost-program-options-dev libdb++-dev libminiupnpc-dev libqrencode-dev qt4-qmake libqt4-dev
 ```
 
 ### Clone the [Peerunity Github Repository](https://github.com/Peerunity/Peerunity)
